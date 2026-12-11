@@ -4,7 +4,7 @@ pipeline {
     environment {
         DIRECTORY_PATH         = "${WORKSPACE}"
         TESTING_ENVIRONMENT    = 'Testing'
-        PRODUCTION_ENVIRONMENT = 'Meet Thakkar'
+        PRODUCTION_ENVIRONMENT = 'Meet Dasharathbhai Thakkar'
     }
 
     stages {
